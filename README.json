@@ -16,10 +16,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-22T07:31:31Z",
-            "open_issues": 2,
+            "open_issues": 1,
             "owner": "JStumpp",
             "repo": "awesome-android",
-            "stars": 12495,
+            "stars": 12498,
             "topics": [
               "android-development",
               "android-library",
@@ -48,7 +48,7 @@
             "open_issues": 2,
             "owner": "nisrulz",
             "repo": "android-tips-tricks",
-            "stars": 4745,
+            "stars": 4746,
             "topics": [
               "adb",
               "android",
@@ -90,7 +90,7 @@
             "open_issues": 33,
             "owner": "ossu",
             "repo": "computer-science",
-            "stars": 211679,
+            "stars": 211715,
             "topics": [
               "awesome-list",
               "computer-science",
@@ -113,10 +113,10 @@
             "language": "Ruby",
             "license": null,
             "last_commit": "2024-06-02T22:46:41Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33814,
+            "stars": 33818,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -139,11 +139,11 @@
             "id": 13491895,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-27T01:01:33Z",
-            "open_issues": 134,
+            "last_commit": "2026-11-30T19:27:03Z",
+            "open_issues": 142,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402459,
+            "stars": 402578,
             "topics": [
               "books",
               "education",
@@ -203,7 +203,7 @@
             "open_issues": 10,
             "owner": "patrickloeber",
             "repo": "MLfromscratch",
-            "stars": 1690,
+            "stars": 1691,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -266,7 +266,7 @@
             "open_issues": 53,
             "owner": "Hack-with-Github",
             "repo": "Awesome-Hacking",
-            "stars": 126904,
+            "stars": 127017,
             "topics": [
               "android",
               "awesome",
@@ -297,7 +297,7 @@
             "open_issues": 8,
             "owner": "TCM-Course-Resources",
             "repo": "Practical-Ethical-Hacking-Resources",
-            "stars": 6140,
+            "stars": 6141,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -449,11 +449,11 @@
             "id": 33578240,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-29T14:41:01Z",
+            "last_commit": "2026-11-30T14:07:37Z",
             "open_issues": 6,
             "owner": "js-org",
             "repo": "js.org",
-            "stars": 5908,
+            "stars": 5911,
             "topics": [
               "community",
               "custom-domains",
@@ -626,10 +626,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-13T04:28:36Z",
-            "open_issues": 162,
+            "open_issues": 165,
             "owner": "TheAlgorithms",
             "repo": "Python",
-            "stars": 226542,
+            "stars": 226568,
             "topics": [
               "algorithm",
               "algorithm-competitions",
@@ -692,7 +692,7 @@
             "open_issues": 38,
             "owner": "rust-lang",
             "repo": "rustlings",
-            "stars": 64858,
+            "stars": 64865,
             "topics": [
               "beginner-friendly",
               "exercises",
@@ -818,7 +818,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:28:12.001Z",
+    "last_updated": "2026-11-30T22:04:53.746Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: List of helpful resources added by the community for the community!",
