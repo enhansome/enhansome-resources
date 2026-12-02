@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "JStumpp",
             "repo": "awesome-android",
-            "stars": 12498,
+            "stars": 12503,
             "topics": [
               "android-development",
               "android-library",
@@ -90,7 +90,7 @@
             "open_issues": 33,
             "owner": "ossu",
             "repo": "computer-science",
-            "stars": 211715,
+            "stars": 211741,
             "topics": [
               "awesome-list",
               "computer-science",
@@ -116,7 +116,7 @@
             "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33818,
+            "stars": 33819,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -140,10 +140,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-30T19:27:03Z",
-            "open_issues": 142,
+            "open_issues": 148,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402578,
+            "stars": 402986,
             "topics": [
               "books",
               "education",
@@ -176,7 +176,7 @@
             "open_issues": 19,
             "owner": "antonmedv",
             "repo": "finder",
-            "stars": 1491,
+            "stars": 1492,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -203,7 +203,7 @@
             "open_issues": 10,
             "owner": "patrickloeber",
             "repo": "MLfromscratch",
-            "stars": 1691,
+            "stars": 1692,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -230,7 +230,7 @@
             "open_issues": 12,
             "owner": "MichaelCade",
             "repo": "90DaysOfDevOps",
-            "stars": 30964,
+            "stars": 30970,
             "topics": [
               "ansible",
               "backup",
@@ -266,7 +266,7 @@
             "open_issues": 53,
             "owner": "Hack-with-Github",
             "repo": "Awesome-Hacking",
-            "stars": 127017,
+            "stars": 127144,
             "topics": [
               "android",
               "awesome",
@@ -297,7 +297,7 @@
             "open_issues": 8,
             "owner": "TCM-Course-Resources",
             "repo": "Practical-Ethical-Hacking-Resources",
-            "stars": 6141,
+            "stars": 6142,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -390,7 +390,7 @@
             "open_issues": 2,
             "owner": "getify",
             "repo": "You-Dont-Know-JS",
-            "stars": 184852,
+            "stars": 184857,
             "topics": [
               "async",
               "book",
@@ -425,7 +425,7 @@
             "open_issues": 4,
             "owner": "thejsway",
             "repo": "thejsway",
-            "stars": 7877,
+            "stars": 7878,
             "topics": [
               "book",
               "es2015",
@@ -449,8 +449,8 @@
             "id": 33578240,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-30T14:07:37Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-01T11:52:58Z",
+            "open_issues": 5,
             "owner": "js-org",
             "repo": "js.org",
             "stars": 5911,
@@ -485,8 +485,8 @@
             "id": 44771822,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-10T13:55:56Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T17:40:59Z",
+            "open_issues": 0,
             "owner": "markshust",
             "repo": "docker-magento",
             "stars": 2867,
@@ -626,10 +626,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-13T04:28:36Z",
-            "open_issues": 165,
+            "open_issues": 171,
             "owner": "TheAlgorithms",
             "repo": "Python",
-            "stars": 226568,
+            "stars": 226596,
             "topics": [
               "algorithm",
               "algorithm-competitions",
@@ -665,7 +665,7 @@
             "open_issues": 5,
             "owner": "patrickloeber",
             "repo": "python-engineer-notebooks",
-            "stars": 801,
+            "stars": 802,
             "topics": []
           },
           "first_seen": "2026-08-28T20:44:39.285Z"
@@ -688,11 +688,11 @@
             "id": 42489829,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:10:46Z",
-            "open_issues": 38,
+            "last_commit": "2026-12-01T10:22:16Z",
+            "open_issues": 36,
             "owner": "rust-lang",
             "repo": "rustlings",
-            "stars": 64865,
+            "stars": 64879,
             "topics": [
               "beginner-friendly",
               "exercises",
@@ -759,7 +759,7 @@
             "open_issues": 3,
             "owner": "labs42io",
             "repo": "clean-code-typescript",
-            "stars": 9848,
+            "stars": 9849,
             "topics": [
               "best-practices",
               "clean-architecture",
@@ -818,7 +818,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:04:53.746Z",
+    "last_updated": "2026-12-02T06:36:55.510Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: List of helpful resources added by the community for the community!",
@@ -827,7 +827,7 @@
       "language": "HTML",
       "license": null,
       "last_commit": "2024-08-21T10:49:01Z",
-      "open_issues": 214,
+      "open_issues": 226,
       "owner": "shahednasser",
       "repo": "awesome-resources",
       "stars": 1975,
